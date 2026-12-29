@@ -1,11 +1,13 @@
 ﻿from fastapi import FastAPI
 
+from app.core.config import settings
 from app.api.routes import home, health
 
 app = FastAPI(
-    title="Knowvia AI",
+    title=settings.app_name,
     description="AI-Powered Multi-Business Website Assistant",
-    version="1.0.0"
+    version=settings.app_version,
+    debug=settings.debug
 )
 
 # Register API routes
