@@ -3,6 +3,9 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+.pytest_cache/
+.coverage
+htmlcov/
 
 # Environment variables and secrets
 .env
@@ -12,10 +15,12 @@ venv/
 # React / Node
 node_modules/
 dist/
+dist-widget/
 
-# Database files
+# Database and vector database
 *.db
 *.sqlite3
+backend/chroma_data/
 
 # IDE and operating system
 .vscode/
@@ -24,4 +29,9 @@ dist/
 Thumbs.db
 
 # Logs
-*.log
+*.log# Local test and sample files
+fake.pdf
+sample-knowledge-pdf.html
+sample-knowledge.docx
+sample-knowledge.pdf
+sample-knowledge.txt
